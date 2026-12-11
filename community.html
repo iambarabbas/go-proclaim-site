@@ -1,116 +1,90 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Community | GO PROCLAIM Members</title>
-<!--seo-->
-<meta name="description" content="GO PROCLAIM members community.">
-<meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#1E2D4F">
-<link rel="icon" type="image/png" href="assets/icon.png">
-<!--/seo-->
-<meta name="claude:search" content="The GO PROCLAIM members community preview: channels for each destination, ideas and prayer requests, a post composer with photo upload, sample posts with photos, Amen reactions and comments, plus community guidelines and upcoming events.">
-<link rel="stylesheet" href="assets/site.css">
-<script>document.documentElement.classList.add('js')</script>
+<title>Community | GO PROCLAIM Subscribers</title>
+<meta name="claude:search" content="A subscriber community feed for a kids missions curriculum: channel list, a post composer, posts with photos, reactions and replies, an upcoming leader call and community rules.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/icon-market.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/brand.css">
+<style>
+body{background:#F3F5F1}
+.app{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.app .in{display:flex;align-items:center;gap:22px;height:68px;max-width:1400px;margin:auto;padding:0 max(3vw,18px)}
+.app .logo img{height:30px;width:auto;display:block}
+.app .pill{font:500 12.5px "Inter Tight",sans-serif;padding:5px 10px;border-radius:999px;background:var(--sage);color:var(--acc)}
+.app nav{display:flex;gap:26px;margin-left:auto;align-items:center;font:500 14.5px "Inter Tight",sans-serif}
+.app nav a{text-decoration:none;color:var(--ink)}
+.app .av{width:38px;height:38px;border-radius:50%;background:#22304A;color:#E8BC57;display:grid;place-items:center;font:600 14px "Inter Tight",sans-serif}
+.sample{background:#22304A;color:#fff;text-align:center;font-size:13.5px;padding:8px 16px}
+.shell{max-width:1240px;margin:0 auto;padding:clamp(24px,3vw,40px) max(3vw,18px) 80px}
+.panel2{background:#fff;border-radius:20px;border:1px solid var(--line);padding:clamp(20px,2.4vw,30px)}
+.panel2 h2{font-size:clamp(24px,2.2vw,30px);margin:0 0 4px}
+.sub{color:var(--muted);font-size:15px;margin:0 0 22px}
+@media(max-width:960px){.app nav.nav{position:static;display:flex;flex-direction:row;align-items:center;gap:16px;border:0;padding:0;background:none}.app nav.nav a.nl{padding:6px 0;border:0}.app nav.nav a.nl::after{left:0;bottom:0}.app nav a.hide{display:none}}
+@media(max-width:420px){.app .pill{display:none}}
+
+.cgrid{display:grid;grid-template-columns:240px minmax(0,1fr) 300px;gap:20px;align-items:start}
+.chan{position:sticky;top:120px}
+.chan a{display:flex;justify-content:space-between;padding:10px 14px;border-radius:12px;text-decoration:none;color:var(--ink);font:500 15px "Inter Tight",sans-serif}
+.chan a.on,.chan a:hover{background:var(--sage)}
+.chan a span{color:var(--muted);font-size:13px}
+.compose{display:flex;gap:14px;align-items:flex-start}
+.compose label{display:block}.compose textarea{width:100%;min-height:80px;border:1px solid var(--line);border-radius:14px;padding:14px;font:16px Inter,sans-serif;resize:vertical}
+.compose .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.av2{width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;font:600 14px "Inter Tight",sans-serif;color:#fff;background:#4F6F66}
+.post{margin-top:20px}
+.post .who{display:flex;gap:12px;align-items:center}
+.post .who b{display:block;font:500 15.5px "Inter Tight",sans-serif;color:var(--ink)}.post .who small{color:var(--muted);font-size:13px}
+.post .ch{margin-left:auto;font:500 12px "Inter Tight",sans-serif;padding:4px 10px;border-radius:999px;background:var(--sage);color:var(--acc)}
+.post p{margin:14px 0}
+.post img{width:100%;max-height:420px;object-fit:cover;border-radius:16px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.acts button{min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:#fff;font:500 14px "Inter Tight",sans-serif;color:var(--ink);cursor:pointer}
+.acts button.on{background:var(--sage);border-color:var(--acc);color:var(--acc)}
+.acts a{margin-left:auto;font-size:13px;color:var(--muted)}
+.reply{display:flex;gap:10px;align-items:flex-start;margin-top:14px;padding:12px;border-radius:14px;background:var(--sand);font-size:15px}
+.reply .av2{width:32px;height:32px;font-size:12px}
+.cmt{margin-top:12px}.cmt input{width:100%;min-height:44px;border:1px solid var(--line);border-radius:999px;padding:0 16px;font:15px Inter,sans-serif}
+.side .panel2+.panel2{margin-top:20px}
+.rules{list-style:none;margin:0;padding:0;display:grid;gap:12px;font-size:14.5px;color:var(--muted)}
+.rules li{padding-left:16px;border-left:2px solid var(--acc)}
+@media(max-width:1100px){.cgrid{grid-template-columns:200px minmax(0,1fr)}.side{grid-column:1/-1}}
+@media(max-width:760px){.cgrid{grid-template-columns:1fr}.chan{position:static;display:flex;overflow-x:auto;gap:6px}.chan h3{display:none}.chan a{flex:none}}
+</style>
 </head>
 <body>
-<div class="page"><!-- MEMBER NAV -->
-<div style="position:sticky;top:16px;z-index:10;padding:0 16px">
-<nav class="mainnav" aria-label="Members" style="max-width:1408px;box-sizing:border-box;margin:0 auto;background:#FFFFFF;border-radius:999px;box-shadow:0 8px 30px rgba(31,42,68,0.10);padding:8px 10px 8px 28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
-<a href="member.html" style="display:flex;align-items:center;gap:14px;text-decoration:none"><img src="assets/logo.png" alt="GO PROCLAIM members home" style="height:52px;width:auto;display:block"><span class="tag tag-o">Members</span></a>
-<div class="mnav">
-<a href="member.html" class="">Dashboard</a>
-<a href="member.html#destinations" class="">My destinations</a>
-<a href="member.html#supplies" class="">Supplies</a>
-<a href="community.html" class="on" aria-current="page">Community</a>
-</div>
-<div style="display:flex;align-items:center;gap:12px">
-<a href="index.html" style="font-size:14px;font-weight:600">Log out</a>
-<div class="avatar" aria-label="Signed in as Jenna Miller">JM</div>
-</div>
-</nav>
-<div class="sample-bar">Preview of the members area · names, posts and products below are sample content</div>
-</div>
+<header class="app"><div class="in">
+  <a class="logo" href="member.html" aria-label="GO PROCLAIM subscribers home"><img src="assets/logo-a-market.svg" alt="GO PROCLAIM" width="378" height="72"></a><span class="pill">Take Flight · Subscribers</span>
+  <nav class="nav" style="display:flex"><a class="nl c1" href="member.html">Dashboard</a><a class="nl c2 hide" href="member.html#destinations">My destinations</a><a class="nl c3 hide" href="member.html#supplies">Supplies</a><a class="nl c4" href="community.html" aria-current="page">Community</a><a class="nl c5 hide" href="index.html">Log out</a><span class="av" aria-label="Jenna M.">JM</span></nav>
+</div></header>
+<div class="sample">Preview of the subscriber area · names, posts and products below are sample content</div>
+<main class="shell"><div class="cgrid">
+  <aside class="chan panel2" style="padding:14px"><h3 style="font-size:14px;color:var(--muted);margin:6px 14px 8px;font-weight:500">Channels</h3><a href="#feed" class="on">All posts<span>48</span></a><a href="#feed" class="">Madagascar<span>17</span></a><a href="#feed" class="">India<span>9</span></a><a href="#feed" class="">Pakistan<span>6</span></a><a href="#feed" class="">Tibet<span>3</span></a><a href="#feed" class="">Lebanon<span>2</span></a><a href="#feed" class="">Saudi Arabia<span>1</span></a><a href="#feed" class="">Ideas &amp; décor<span>21</span></a><a href="#feed" class="">Prayer requests<span>12</span></a></aside>
+  <div id="feed">
+    <form class="panel2" data-preview><div class="compose"><span class="av2" style="background:#22304A;color:#E8BC57">JM</span><div style="flex:1"><label><span style="position:absolute;left:-9999px">Share a stamp from your trip</span><textarea placeholder="Share a stamp from your trip…"></textarea></label>
+      <div class="bar"><label class="btn line" style="min-height:40px;padding:0 16px;font-size:14px;background:#fff;color:var(--ink);border-color:var(--line);cursor:pointer">Add photos<input type="file" accept="image/*" multiple style="display:none"></label>
+      <select class="sel" style="min-height:40px;border-radius:999px;border:1px solid var(--line);padding:0 14px;font:500 14px 'Inter Tight',sans-serif;background:#fff"><option>Madagascar</option><option>Ideas &amp; décor</option><option>Prayer requests</option></select>
+      <button class="btn" type="submit" style="margin-left:auto;min-height:42px">Post</button></div></div></div></form>
+    <article class="panel2 post"><div class="who"><span class="av2" style="background:#708A9C">MA</span><span><b>Marcus T.</b><small>Austin homeschool co-op · 2h</small></span><span class="ch">Madagascar</span></div>
+<p>Our "locals" stole the show this week! One of our dads wore the lemur costume all morning and the kids could not stop asking him questions. When a 7-year-old told him "Antsoy Jesoa! You can call on Jesus!" I teared up.</p><img src="assets/event.webp" alt="Photo shared by Marcus T." loading="lazy"><div class="acts"><button data-react>Amen <b>24</b></button><button data-react>Love this <b>8</b></button><button>Comment · 9</button><a href="#report">Report</a></div><div class="reply"><span class="av2" style="background:#BC9051">RW</span><span><b>Rachel W.</b> Love this! We're borrowing the lemur idea for March.</span></div>
+<label class="cmt"><span style="position:absolute;left:-9999px">Write a comment</span><input placeholder="Write a comment…"></label></article>
+    <article class="panel2 post"><div class="who"><span class="av2" style="background:#BC9051">RW</span><span><b>Rachel W.</b><small>Grace Kids · Tampa, FL · Yesterday</small></span><span class="ch">Ideas &amp; décor</span></div>
+<p>Drum tip for younger groups: oatmeal canisters are lighter than coffee cans and easier for little hands. We pre-cut the balloons and it saved us 15 minutes.</p><img src="assets/drums.webp" alt="Photo shared by Rachel W." loading="lazy"><div class="acts"><button data-react>Amen <b>31</b></button><button data-react>Love this <b>10</b></button><button>Comment · 6</button><a href="#report">Report</a></div>
+<label class="cmt"><span style="position:absolute;left:-9999px">Write a comment</span><input placeholder="Write a comment…"></label></article>
+    <article class="panel2 post"><div class="who"><span class="av2" style="background:#22304A">JM</span><span><b>Jenna M.</b><small>Children's director · Orlando · 2d</small></span><span class="ch">Prayer requests</span></div>
+<p>We fly to Pakistan in two weeks with two services and about 90 kids. Would you pray for our volunteers who are playing "locals" for the first time, and that our kids would be bold?</p><div class="acts"><button data-react>Amen <b>42</b></button><button data-react>Love this <b>14</b></button><button>Comment · 14</button><a href="#report">Report</a></div><div class="reply"><span class="av2" style="background:#4F6F66">OA</span><span><b>Olivia A.</b> Praying for you all! The Pakistan locals' questions are some of my favorite moments.</span></div>
+<label class="cmt"><span style="position:absolute;left:-9999px">Write a comment</span><input placeholder="Write a comment…"></label></article>
+  </div>
+  <aside class="side">
+    <section class="panel2"><p class="eyebrow">Upcoming</p><h2 style="font-size:22px">Leader prep call: Pakistan</h2><p class="sub">Thursday · 7:00 pm ET · 45 min</p><a class="btn dark" href="#feed" style="width:100%">Save my seat</a></section>
+    <section class="panel2"><p class="eyebrow">Flight rules</p><ul class="rules"><li>This space is for leaders and parents. Please don't post kids' full names.</li><li>Get permission before sharing photos where children's faces show.</li><li>Encourage, share ideas and pray for one another.</li></ul></section>
+  </aside>
+</div></main>
+<script src="assets/brand.js"></script>
 
-<section style="padding:28px 16px 96px" class="tex-grid">
-<div style="max-width:1376px;margin:0 auto;display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start">
-<aside class="card" style="flex:1 1 220px;padding:20px;position:sticky;top:130px">
-<div class="eyebrow" style="padding:4px 14px 10px">Channels</div>
-<nav class="chan" aria-label="Community channels" style="display:flex;flex-direction:column;gap:2px"><a href="#feed" class="on"><span>All posts</span><span class="muted" style="font-weight:600">48</span></a><a href="#feed" class=""><span>Madagascar</span><span class="muted" style="font-weight:600">17</span></a><a href="#feed" class=""><span>India</span><span class="muted" style="font-weight:600">9</span></a><a href="#feed" class=""><span>Pakistan</span><span class="muted" style="font-weight:600">6</span></a><a href="#feed" class=""><span>Tibet</span><span class="muted" style="font-weight:600">3</span></a><a href="#feed" class=""><span>Lebanon</span><span class="muted" style="font-weight:600">2</span></a><a href="#feed" class=""><span>Saudi Arabia</span><span class="muted" style="font-weight:600">1</span></a><a href="#feed" class=""><span>Ideas &amp; décor</span><span class="muted" style="font-weight:600">21</span></a><a href="#feed" class=""><span>Prayer requests</span><span class="muted" style="font-weight:600">12</span></a></nav>
-</aside>
-<div id="feed" style="flex:3 1 520px;min-width:0;display:flex;flex-direction:column;gap:20px">
-<div class="card" style="padding:22px;border-radius:24px">
-<div style="display:flex;gap:12px;align-items:flex-start">
-<div class="avatar">JM</div>
-<div style="flex:1;min-width:0">
-<label for="np" class="eyebrow" style="font-size:13px">Share a stamp from your trip</label>
-<textarea id="np" class="input" rows="3" style="width:100%;margin-top:8px" placeholder="How did your flight go? Share photos, ideas or a prayer request…"></textarea>
-<div style="margin-top:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between">
-<div style="display:flex;gap:10px;flex-wrap:wrap"><label class="b b-w" style="padding:11px 16px;font-size:12px;border:1.5px solid #DDD5C6"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2D4F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-9 8"/></svg> Add photos<input type="file" accept="image/*" multiple style="position:absolute;left:-9999px"></label><select class="input" aria-label="Channel" style="height:44px;font-size:14px"><option>Madagascar</option><option>Ideas &amp; décor</option><option>Prayer requests</option></select></div>
-<button class="b b-o btn" type="button" style="padding:12px 20px">Post <span class="arr">→</span></button>
-</div>
-</div>
-</div>
-</div>
-<article class="card post rv">
-<div style="display:flex;gap:12px;align-items:center">
-<div class="avatar" style="background:#F2A23D;color:#FFFFFF">MA</div>
-<div style="flex:1;min-width:0"><div style="font-weight:700">Marcus T.</div><div class="muted" style="font-size:13px">Austin homeschool co-op · 2h</div></div>
-<span class="tag">Madagascar</span>
-</div>
-<p style="margin:16px 0 0;font-size:16px;line-height:1.65">Our "locals" stole the show this week! One of our dads wore the lemur costume all morning and the kids could not stop asking him questions. When a 7-year-old told him "Antsoy Jesoa! You can call on Jesus!" I teared up.</p>
-<img src="assets/event.webp" alt="Photo shared by Marcus T.">
-<div class="react"><button type="button" aria-pressed="false" data-n="24">Amen <b>24</b></button><button type="button" aria-pressed="false" data-n="8">Love this <b>8</b></button><button type="button" onclick="this.closest('article').querySelector('input').focus()">Comment · 9</button><a href="#report" style="margin-left:auto;align-self:center;font-size:13px" class="muted">Report</a></div>
-<div style="display:flex;gap:10px;margin-top:14px"><div class="avatar" style="width:34px;height:34px;font-size:13px;background:#E6EEF7">RW</div><div style="background:#F7F1E5;border-radius:14px;padding:10px 14px;font-size:15px;line-height:1.5"><b>Rachel W.</b> Love this! We're borrowing the lemur idea for March.</div></div>
-<div style="display:flex;gap:10px;margin-top:14px"><label class="sr" for="c-MA" style="position:absolute;left:-9999px">Write a comment</label><input id="c-MA" class="input" style="height:44px;flex:1;border-radius:999px;font-size:15px" placeholder="Write a comment…"></div>
-</article><article class="card post rv">
-<div style="display:flex;gap:12px;align-items:center">
-<div class="avatar" style="background:#4E8F8A;color:#FFFFFF">RW</div>
-<div style="flex:1;min-width:0"><div style="font-weight:700">Rachel W.</div><div class="muted" style="font-size:13px">Grace Kids · Tampa, FL · Yesterday</div></div>
-<span class="tag">Ideas &amp; décor</span>
-</div>
-<p style="margin:16px 0 0;font-size:16px;line-height:1.65">Drum tip for younger groups: oatmeal canisters are lighter than coffee cans and easier for little hands. We pre-cut the balloons and it saved us 15 minutes.</p>
-<img src="assets/drums.webp" alt="Photo shared by Rachel W.">
-<div class="react"><button type="button" aria-pressed="false" data-n="31">Amen <b>31</b></button><button type="button" aria-pressed="false" data-n="10">Love this <b>10</b></button><button type="button" onclick="this.closest('article').querySelector('input').focus()">Comment · 6</button><a href="#report" style="margin-left:auto;align-self:center;font-size:13px" class="muted">Report</a></div>
-
-<div style="display:flex;gap:10px;margin-top:14px"><label class="sr" for="c-RW" style="position:absolute;left:-9999px">Write a comment</label><input id="c-RW" class="input" style="height:44px;flex:1;border-radius:999px;font-size:15px" placeholder="Write a comment…"></div>
-</article><article class="card post rv">
-<div style="display:flex;gap:12px;align-items:center">
-<div class="avatar" style="background:#C2551B;color:#FFFFFF">JM</div>
-<div style="flex:1;min-width:0"><div style="font-weight:700">Jenna M.</div><div class="muted" style="font-size:13px">Children's director · Orlando · 2d</div></div>
-<span class="tag">Prayer requests</span>
-</div>
-<p style="margin:16px 0 0;font-size:16px;line-height:1.65">We fly to Pakistan in two weeks with two services and about 90 kids. Would you pray for our volunteers who are playing "locals" for the first time, and that our kids would be bold?</p>
-
-<div class="react"><button type="button" aria-pressed="false" data-n="42">Amen <b>42</b></button><button type="button" aria-pressed="false" data-n="14">Love this <b>14</b></button><button type="button" onclick="this.closest('article').querySelector('input').focus()">Comment · 14</button><a href="#report" style="margin-left:auto;align-self:center;font-size:13px" class="muted">Report</a></div>
-<div style="display:flex;gap:10px;margin-top:14px"><div class="avatar" style="width:34px;height:34px;font-size:13px;background:#E6EEF7">OA</div><div style="background:#F7F1E5;border-radius:14px;padding:10px 14px;font-size:15px;line-height:1.5"><b>Olivia A.</b> Praying for you all! The Pakistan locals' questions are some of my favorite moments.</div></div>
-<div style="display:flex;gap:10px;margin-top:14px"><label class="sr" for="c-JM" style="position:absolute;left:-9999px">Write a comment</label><input id="c-JM" class="input" style="height:44px;flex:1;border-radius:999px;font-size:15px" placeholder="Write a comment…"></div>
-</article>
-</div>
-<aside style="flex:1 1 260px;display:flex;flex-direction:column;gap:20px;min-width:0">
-<div class="card" style="padding:26px;background:#1E2D4F;color:#FFFFFF">
-<div class="eyebrow" style="color:#F2A23D">Upcoming</div>
-<div class="h3" style="margin-top:8px;font-size:22px">Leader prep call: Pakistan</div>
-<p style="margin:8px 0 16px;color:#C9D1E3;font-size:15px">Thursday · 7:00 pm ET · 45 min</p>
-<a class="b b-o btn" href="#feed" style="padding:12px 18px;font-size:12px">Save my seat</a>
-</div>
-<div class="card" style="padding:26px">
-<div class="eyebrow">Flight rules</div>
-<div style="margin-top:14px;display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.5">
-<div style="display:flex;gap:10px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E36B2D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 auto;margin-top:3px"><path d="M20 6 9 17l-5-5"></path></svg><span>This space is for leaders and parents. Please don't post kids' full names.</span></div>
-<div style="display:flex;gap:10px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E36B2D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 auto;margin-top:3px"><path d="M20 6 9 17l-5-5"></path></svg><span>Get permission before sharing photos where children's faces show.</span></div>
-<div style="display:flex;gap:10px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E36B2D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 auto;margin-top:3px"><path d="M20 6 9 17l-5-5"></path></svg><span>Encourage, share ideas and pray for one another.</span></div>
-</div>
-</div>
-</aside>
-</div>
-</section>
-<script>{
-document.querySelectorAll('.react button[data-n]').forEach(b=>b.addEventListener('click',()=>{
-const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);b.classList.toggle('on',on);
-const n=+b.dataset.n+(on?1:0);b.querySelector('b').textContent=n;}));
-}</script>
-</div><script src="assets/site.js"></script>
 </body>
 </html>

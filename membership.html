@@ -1,131 +1,122 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Membership: Every Kids Missions Experience | GO PROCLAIM</title>
-<!--seo-->
-<meta name="robots" content="noindex, nofollow"><!-- preview only: remove at launch -->
-<meta name="description" content="One membership unlocks every GO PROCLAIM destination guide, the full media package, printables, supply lists and a community of children's ministry leaders.">
-<link rel="canonical" href="https://goproclaim.com/membership">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="GO PROCLAIM">
-<meta property="og:title" content="Membership: Every Kids Missions Experience | GO PROCLAIM">
-<meta property="og:description" content="One membership unlocks every GO PROCLAIM destination guide, the full media package, printables, supply lists and a community of children's ministry leaders.">
-<meta property="og:url" content="https://goproclaim.com/membership">
-<meta property="og:image" content="https://goproclaim.com/assets/og-image.jpg">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="GO PROCLAIM: Board your first flight. Kids missions curriculum.">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Membership: Every Kids Missions Experience | GO PROCLAIM">
-<meta name="twitter:description" content="One membership unlocks every GO PROCLAIM destination guide, the full media package, printables, supply lists and a community of children's ministry leaders.">
-<meta name="twitter:image" content="https://goproclaim.com/assets/og-image.jpg">
-<meta name="theme-color" content="#1E2D4F">
-<link rel="icon" type="image/png" href="assets/icon.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who is membership for?", "acceptedAnswer": {"@type": "Answer", "text": "Children's pastors, teachers, homeschool parents and co-op leaders who want to run GO PROCLAIM experiences with their kids."}}, {"@type": "Question", "name": "Can I try it before I join?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The free India sample includes a full lesson, leader guide and passport stamp."}}, {"@type": "Question", "name": "Do I need to run every destination in order?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every experience stands on its own. Pick a destination, gather your crew and go."}}, {"@type": "Question", "name": "What ages does it work for?", "acceptedAnswer": {"@type": "Answer", "text": "Each experience is designed for kindergarten through 5th grade, with preschool lesson plans included and a separate Teen Course."}}, {"@type": "Question", "name": "How do the Amazon supply links work?", "acceptedAnswer": {"@type": "Answer", "text": "Each destination has a supply list with links to the craft, décor and costume items we use, so you can order everything in one sitting."}}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://goproclaim.com/"}, {"@type": "ListItem", "position": 2, "name": "Membership", "item": "https://goproclaim.com/membership"}]}</script>
-<!--/seo-->
-<meta name="claude:search" content="GO PROCLAIM membership: a boarding-pass styled plan card listing every destination guide, media package, supply links and leader community, three steps to get started, and an FAQ. Price shown as a placeholder.">
-<link rel="stylesheet" href="assets/site.css">
-<script>document.documentElement.classList.add('js')</script>
+<title>Subscription: Every Kids Missions Experience | GO PROCLAIM</title>
+<meta name="claude:search" content="The subscription page of a kids missions curriculum: a photo hero, a list of everything the subscription unlocks beside a boarding-pass style price card, three steps to get started and a short FAQ.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/icon-market.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/brand.css">
+<style>
+.passgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,96px);align-items:center}
+.unlock{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.unlock li{display:flex;gap:14px;align-items:flex-start;font-size:17px;color:var(--muted)}
+.unlock b{color:var(--ink);font-weight:600}
+.unlock svg{flex:none;width:24px;height:24px;fill:none;stroke:var(--acc);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-top:2px}
+.bp{position:relative;border-radius:24px;background:#fff;box-shadow:0 30px 80px rgba(30,40,38,.16);overflow:hidden}
+.bp .top2{background:var(--indigo);color:#fff;padding:22px 28px;display:flex;justify-content:space-between;align-items:center;font:500 14px "Inter Tight",sans-serif}
+.bp .top2 img{height:26px}
+.bp .rows{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:26px 28px;border-bottom:2px dashed var(--line)}
+.bp .rows small{display:block;font-size:12px;color:var(--muted)}
+.bp .rows b{font:600 18px "Inter Tight",sans-serif;color:var(--ink)}
+.bp .fare{padding:26px 28px}
+.bp .fare big{display:block;font:600 34px "Inter Tight",sans-serif;letter-spacing:-.03em;color:var(--ink)}
+.bp .fare p{margin:4px 0 22px;color:var(--muted);font-size:14px}
+.bp .fare .btn{width:100%}
+.bp .fare .alt{display:block;text-align:center;margin-top:14px;font:500 15px "Inter Tight",sans-serif;color:var(--ink)}
+.bp::before,.bp::after{content:"";position:absolute;top:calc(100% - 158px);width:28px;height:28px;border-radius:50%;background:var(--sand)}
+.bp::before{left:-14px}.bp::after{right:-14px}
+@media(max-width:860px){.passgrid{grid-template-columns:1fr}}
+.faqwrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px)}
+@media(max-width:860px){.faqwrap{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-<div class="page"><!-- NAV -->
-<div style="position:sticky;top:16px;z-index:10;padding:0 16px">
-<nav class="mainnav" aria-label="Main" style="max-width:1408px;box-sizing:border-box;margin:0 auto;background:#FFFFFF;border-radius:999px;box-shadow:0 8px 30px rgba(31,42,68,0.10);padding:8px 10px 8px 28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
-<a href="index.html" style="display:flex;align-items:center"><img src="assets/logo.png" alt="GO PROCLAIM home" style="height:52px;width:auto;display:block"></a>
-<div style="display:flex;flex-wrap:wrap;align-items:center;gap:26px;font-size:16px;font-weight:600">
-<a href="curriculum.html" class="navlink" style="text-decoration:none">Curriculum</a>
-<a href="madagascar.html" class="navlink" style="text-decoration:none">Destinations</a>
-<a href="about.html" class="navlink" style="text-decoration:none">About</a>
-<a href="membership.html" class="navlink on" style="text-decoration:none" aria-current="page">Membership</a>
-<a href="login.html" class="navlink" style="text-decoration:none">Member login</a>
-<a class="btn" href="index.html#sample" style="text-decoration:none;background:#C2551B;color:#FFFFFF;padding:13px 22px;border-radius:999px;font-size:14px;letter-spacing:1px;text-transform:uppercase">Free sample <span class="arr">→</span></a>
-<details class="mmenu"><summary aria-label="Menu">Menu</summary><div class="mmenu-list">
-<a href="index.html">Home</a><a href="curriculum.html">Curriculum</a><a href="madagascar.html">Destinations</a><a href="about.html">About</a><a href="membership.html">Membership</a><a href="login.html">Member login</a><a href="index.html#sample">Free sample</a>
-</div></details>
-</div>
-</nav>
-</div>
-<a class="mcta" href="index.html#sample">Get the free India sample <span class="arr">→</span></a>
+<header class="top">
+  <div class="in">
+    <a class="logo" href="index.html" aria-label="GO PROCLAIM home"><img src="assets/logo-a-market.svg" alt="GO PROCLAIM" width="378" height="72"></a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav">
+      <a class="nl c1" href="curriculum.html">Take Flight</a>
+      <a class="nl c2" href="index.html#destinations">Destinations</a>
+      <a class="nl c3" href="about.html">About</a>
+      <a class="nl c4" href="membership.html" aria-current="page">Subscription</a>
+      <a class="nl c5" href="login.html">Log in</a>
+      <a class="btn" href="membership.html">Subscribe</a>
+    </nav>
+  </div>
+</header>
 <section class="phero">
-<div class="phero-in">
-<img class="phero-img" src="assets/dusk.webp" alt="" aria-hidden="true">
-<img class="fp bob" src="assets/flightpath.webp" alt="" aria-hidden="true">
-<div class="wrap" style="position:relative">
-<div class="eyebrow" style="color:#F2A23D">Membership</div>
-<h1 class="h1">One pass. Every <span class="nw"><em style="color:#F2A23D">destination</em>.</span></h1>
-<p class="lead">Everything you need to lead the whole journey: every experience guide, the full media package, supply lists and a community of leaders who go.</p>
-
-</div>
-</div>
+  <img src="assets/dusk.webp" alt="Kids gathered at dusk during a GO PROCLAIM experience" fetchpriority="high" style="object-position:60% 40%">
+  <div class="wrap">
+    <p class="eyebrow">Take Flight subscription</p>
+    <h1>One pass. Every destination.</h1>
+    <p>Everything you need to lead the whole journey: every experience guide, the full media package, supply lists and a community of leaders who go.</p>
+    <div class="row"><a class="btn" href="login.html#join">Become a subscriber</a><a class="btn ghost" href="login.html">Log in</a></div>
+  </div>
 </section>
 
-<section class="band tex-topo" style="padding-top:80px">
-<div class="wrap split" style="align-items:flex-start">
-<div class="rv">
-<div class="eyebrow">What's included</div>
-<h2 class="h2">Your pass <span class="nw"><em>unlocks</em>.</span></h2>
-<div style="margin-top:30px"><div style="display:flex;flex-direction:column;gap:14px"><div style="display:flex;gap:12px;align-items:flex-start;font-size:17px;line-height:1.5"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E36B2D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 auto;margin-top:3px"><path d="M20 6 9 17l-5-5"></path></svg><span><b>Every destination guide</b>: Madagascar, India, Pakistan, Tibet, Lebanon and Saudi Arabia, with new destinations as they launch</span></div><div style="display:flex;gap:12px;align-items:flex-start;font-size:17px;line-height:1.5"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E36B2D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 auto;margin-top:3px"><path d="M20 6 9 17l-5-5"></path></svg><span><b>The media package</b>: inflight, story and promo videos, plus worship songs in each country's language</span></div><div style="display:flex;gap:12px;align-items:flex-start;font-size:17px;line-height:1.5"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E36B2D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 auto;margin-top:3px"><path d="M20 6 9 17l-5-5"></path></svg><span><b>Printables</b>: passports, boarding passes, postcards, coloring pages and Prayer Peg cards</span></div><div style="display:flex;gap:12px;align-items:flex-start;font-size:17px;line-height:1.5"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E36B2D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 auto;margin-top:3px"><path d="M20 6 9 17l-5-5"></path></svg><span><b>Supply lists</b> with Amazon links for every craft, game and costume</span></div><div style="display:flex;gap:12px;align-items:flex-start;font-size:17px;line-height:1.5"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E36B2D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 auto;margin-top:3px"><path d="M20 6 9 17l-5-5"></path></svg><span><b>Youngest GOers</b> preschool lesson plans in every experience</span></div><div style="display:flex;gap:12px;align-items:flex-start;font-size:17px;line-height:1.5"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E36B2D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 auto;margin-top:3px"><path d="M20 6 9 17l-5-5"></path></svg><span><b>The leaders' community</b>: share photos and ideas, and access member-only Expeditions</span></div></div></div>
-</div>
-<div class="rv pass card" style="overflow:hidden;border-radius:28px">
-<div style="background:#C2551B;color:#FFFFFF;padding:16px 32px;display:flex;justify-content:space-between;align-items:center"><span class="eyebrow" style="color:#FFFFFF;font-size:18px">Boarding pass</span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="#FFFFFF" style="transform:rotate(90deg)"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"></path></svg></div>
-<div style="padding:34px 36px 28px">
-<div style="display:flex;flex-wrap:wrap;gap:30px">
-<div><div class="eyebrow muted" style="font-size:13px;color:#5A6582">Passenger</div><div class="h3" style="font-size:24px">Member</div></div>
-<div><div class="eyebrow" style="font-size:13px;color:#5A6582">Destinations</div><div class="h3" style="font-size:24px">All</div></div>
-<div><div class="eyebrow" style="font-size:13px;color:#5A6582">Class</div><div class="h3" style="font-size:24px">Leader</div></div>
-</div>
-<div style="margin-top:28px;display:flex;align-items:baseline;gap:10px"><span style="font-family:'Oswald',sans-serif;font-weight:700;font-size:64px;line-height:1">[PRICE]</span><span class="muted" style="font-size:18px">/ month</span></div>
-<p class="note" style="margin:8px 0 0">Price and billing options to be confirmed.</p>
-</div>
-<div aria-hidden="true" style="position:relative;height:0;border-top:2px dashed #E6E1D8;margin:0 24px"><span style="position:absolute;left:-40px;top:-15px;width:28px;height:28px;border-radius:50%;background:#F7F1E5"></span><span style="position:absolute;right:-40px;top:-15px;width:28px;height:28px;border-radius:50%;background:#F7F1E5"></span></div>
-<div style="padding:28px 36px 34px">
-<a class="b b-n btn" href="login.html#join" style="width:100%;justify-content:center">Become a member <span class="arr">→</span></a>
-<p style="margin:14px 0 0;text-align:center;font-size:15px" class="muted">Already a member? <a href="login.html" style="font-weight:700">Log in</a></p>
-</div>
-</div>
-</div>
-</section>
-
-<section class="band" style="background:#FFFFFF">
-<div class="wrap">
-<div class="rv"><div class="eyebrow">How it works</div><h2 class="h2">Three steps to <span class="nw"><em>takeoff</em>.</span></h2></div>
-<div class="grid stagger" style="margin-top:44px">
-<div class="card rv" style="padding:30px;background:#F7F1E5;box-shadow:none"><div class="brush" style="font-size:44px;color:#C2551B;line-height:1">1</div><h3 class="h3" style="margin-top:10px">Join</h3><p style="margin:8px 0 0;color:#46506A;line-height:1.6">Create your account and choose your plan. You're in right away.</p></div>
-<div class="card rv" style="padding:30px;background:#F7F1E5;box-shadow:none"><div class="brush" style="font-size:44px;color:#C2551B;line-height:1">2</div><h3 class="h3" style="margin-top:10px">Pick a destination</h3><p style="margin:8px 0 0;color:#46506A;line-height:1.6">Download the guide and media, then order supplies from the list.</p></div>
-<div class="card rv" style="padding:30px;background:#F7F1E5;box-shadow:none"><div class="brush" style="font-size:44px;color:#C2551B;line-height:1">3</div><h3 class="h3" style="margin-top:10px">Go</h3><p style="margin:8px 0 0;color:#46506A;line-height:1.6">Build your team, run the experience and share your photos in the community.</p></div>
-</div>
-</div>
+<section class="band tint">
+  <div class="wrap passgrid">
+    <div><p class="eyebrow">What's included</p><h2>Your pass unlocks.</h2>
+      <ul class="unlock" style="margin-top:28px"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Every destination guide:</b> Madagascar, India, Pakistan, Tibet, Lebanon and Saudi Arabia, with new destinations as they launch</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>The media package:</b> inflight, story and promo videos, plus worship songs in each country's language</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Printables:</b> passports, boarding passes, postcards, coloring pages and Prayer Peg cards</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Supply lists</b> with Amazon links for every craft, game and costume</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Youngest GOers</b> preschool lesson plans in every experience</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>The leaders' community:</b> share photos and ideas, and access member-only Expeditions</span></li></ul></div>
+    <div class="bp">
+      <div class="top2"><img src="assets/logo-a-market-white.svg" alt="GO PROCLAIM"><span>Boarding pass</span></div>
+      <div class="rows"><div><small>Passenger</small><b>Subscriber</b></div><div><small>Destinations</small><b>All</b></div><div><small>Class</small><b>Leader</b></div></div>
+      <div class="fare"><big>Price to be confirmed</big><p>Price and billing options to be confirmed.</p><a class="btn dark" href="login.html#join">Become a subscriber</a><a class="alt" href="login.html">Already a subscriber? Log in</a></div>
+    </div>
+  </div>
 </section>
 
 <section class="band">
-<div class="wrap" style="max-width:860px">
-<div class="rv"><div class="eyebrow">Questions</div><h2 class="h2">Before you <span class="nw"><em>board</em>.</span></h2></div>
-<div style="margin-top:36px;display:flex;flex-direction:column;gap:12px"><details class="q rv"><summary>Who is membership for?</summary><p>Children's pastors, teachers, homeschool parents and co-op leaders who want to run GO PROCLAIM experiences with their kids.</p></details><details class="q rv"><summary>Can I try it before I join?</summary><p>Yes. The free India sample includes a full lesson, leader guide and passport stamp.</p></details><details class="q rv"><summary>Do I need to run every destination in order?</summary><p>No. Every experience stands on its own. Pick a destination, gather your crew and go.</p></details><details class="q rv"><summary>What ages does it work for?</summary><p>Each experience is designed for kindergarten through 5th grade, with preschool lesson plans included and a separate Teen Course.</p></details><details class="q rv"><summary>How do the Amazon supply links work?</summary><p>Each destination has a supply list with links to the craft, décor and costume items we use, so you can order everything in one sitting.</p></details><details class="q rv"><summary>Can I cancel anytime?</summary><p>[Answer to confirm with Tony once billing terms are set.]</p></details></div>
-</div>
+  <div class="wrap">
+    <div class="head"><p class="eyebrow">How it works</p><h2>Three steps to takeoff.</h2></div>
+    <div class="steps3">
+      <div><h3>Join</h3><p>Create your account and choose your plan. You're in right away.</p></div>
+      <div><h3>Pick a destination</h3><p>Download the guide and media, then order supplies from the list.</p></div>
+      <div><h3>Go</h3><p>Build your team, run the experience and share your photos in the community.</p></div>
+    </div>
+  </div>
 </section>
-<!-- FOOTER -->
-<footer style="background:#FFFFFF;border-top:1px solid #E6E1D8;padding:72px 24px 48px">
-<div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:48px;justify-content:space-between">
-<div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:18px">
-<img loading="lazy" decoding="async" src="assets/logo.png" alt="GO PROCLAIM" style="height:72px;width:auto;align-self:flex-start">
-<p style="margin:0;font-family:'Caveat Brush',cursive;font-size:24px;line-height:1.3;color:#1E2D4F">Know Him. <span style="color:#C2551B">Love Him.</span> Proclaim Him.</p>
-<form style="display:flex;flex-direction:column;gap:10px;max-width:420px" onsubmit="event.preventDefault()">
-<label for="nl" style="font-size:15px;font-weight:700">Get a new destination in your inbox</label>
-<div style="display:flex;flex-wrap:wrap;gap:10px">
-<input id="nl" type="email" placeholder="you@church.org" style="flex:1 1 200px;height:50px;border-radius:999px;border:1px solid #D6D0C4;padding:0 20px;font-size:16px;font-family:inherit;background:#F7F1E5">
-<button class="btn" type="submit" style="height:50px;padding:0 22px;border:0;border-radius:999px;background:#C2551B;color:#FFFFFF;font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;font-family:inherit">Stamp me in</button>
-</div>
-</form>
-</div>
-<div style="display:flex;flex-wrap:wrap;gap:48px"><div style="display:flex;flex-direction:column;gap:10px;min-width:150px"><div class="eyebrow" style="font-size:14px">Experiences</div><a href="madagascar.html" style="text-decoration:none;font-size:15px">Madagascar</a><a href="index.html#destinations" style="text-decoration:none;font-size:15px">All destinations</a><a href="index.html#sample" style="text-decoration:none;font-size:15px">Free India sample</a></div><div style="display:flex;flex-direction:column;gap:10px;min-width:150px"><div class="eyebrow" style="font-size:14px">Curriculum</div><a href="curriculum.html#more" style="text-decoration:none;font-size:15px">VBS Week</a><a href="curriculum.html#more" style="text-decoration:none;font-size:15px">Teen Course</a><a href="curriculum.html#more" style="text-decoration:none;font-size:15px">Passport Guide</a><a href="curriculum.html#more" style="text-decoration:none;font-size:15px">Training & events</a></div><div style="display:flex;flex-direction:column;gap:10px;min-width:150px"><div class="eyebrow" style="font-size:14px">GO PROCLAIM</div><a href="about.html" style="text-decoration:none;font-size:15px">About</a><a href="membership.html" style="text-decoration:none;font-size:15px">Membership</a><a href="login.html" style="text-decoration:none;font-size:15px">Member login</a><a href="about.html#contact" style="text-decoration:none;font-size:15px">Contact</a></div></div>
-</div>
-<div style="max-width:1200px;margin:48px auto 0;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;font-size:14px;color:#5A6582">
-<div>© 2026 GO PROCLAIM · Seedfall Studios LLC · Statistic source: Joshua Project</div>
-<div style="display:flex;gap:24px"><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="about.html#contact">Contact</a></div>
-</div>
+
+<section class="band sea">
+  <div class="wrap faqwrap">
+    <div><p class="eyebrow">Questions</p><h2>Before you board.</h2></div>
+    <div><details class="faq"><summary>Who is the subscription for?</summary><p>Children's pastors, teachers, homeschool parents and co-op leaders who want to run GO PROCLAIM experiences with their kids.</p></details><details class="faq"><summary>Do I need to run every destination in order?</summary><p>No. Every experience stands on its own. Pick a destination, gather your crew and go.</p></details><details class="faq"><summary>What ages does it work for?</summary><p>Each experience is designed for kindergarten through 5th grade, with preschool lesson plans included and a separate Teen Course.</p></details><details class="faq"><summary>How do the Amazon supply links work?</summary><p>Each destination has a supply list with links to the craft, décor and costume items we use, so you can order everything in one sitting.</p></details><details class="faq"><summary>Can I cancel anytime?</summary><p>Answer to confirm with Tony once billing terms are set.</p></details></div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <img src="assets/event.webp" alt="Kids and a costumed local at a GO PROCLAIM experience" loading="lazy">
+    <div>
+      <p class="eyebrow">Now boarding</p>
+      <h2>Your kids are ready to go.</h2>
+      <p>Become a subscriber to unlock every destination.</p>
+      <div class="links"><a class="btn" href="login.html#join">Become a subscriber</a><a href="login.html">Already a subscriber? Log in</a></div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="fin">
+      <div>
+        <img class="lg" src="assets/logo-a-market-white.svg" alt="GO PROCLAIM" width="378" height="72" loading="lazy">
+        <p class="tag">Know Him. Love Him. Proclaim Him.</p>
+        <p style="margin:0 0 10px;font-size:14px">Get a new destination in your inbox</p>
+        <form class="mini" data-preview><input type="email" placeholder="Email" aria-label="Email" required><button class="btn" type="submit">Stamp me in</button></form>
+      </div>
+      <div><h4>Experiences</h4><ul><li><a href="madagascar.html">Madagascar</a></li><li><a href="index.html#destinations">All destinations</a></li><li><a href="membership.html">Subscribe</a></li></ul></div>
+      <div><h4>Take Flight</h4><ul><li><a href="curriculum.html">How it works</a></li><li><a href="curriculum.html#more">VBS Week</a></li><li><a href="curriculum.html#more">Teen Course</a></li><li><a href="curriculum.html#more">Passport Guide</a></li><li><a href="curriculum.html#more">Training &amp; events</a></li></ul></div>
+      <div><h4>GO PROCLAIM</h4><ul><li><a href="about.html">About</a></li><li><a href="membership.html">Subscription</a></li><li><a href="login.html">Log in</a></li><li><a href="member.html">Subscriber area (preview)</a></li><li><a href="about.html#contact">Contact</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© 2026 GO PROCLAIM · Seedfall Studios LLC · Statistic source: Joshua Project</span><span><a href="#privacy">Privacy</a><a href="#terms">Terms</a></span></div>
+  </div>
 </footer>
-</div><script src="assets/site.js"></script>
+<script src="assets/brand.js"></script>
+
 </body>
 </html>

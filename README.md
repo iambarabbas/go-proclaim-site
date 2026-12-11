@@ -1,19 +1,13 @@
-# GO PROCLAIM — Website sample
+# GO PROCLAIM website — Take Flight redesign
 
-Clickable preview of the new GO PROCLAIM website and members area.
+New brand for GO PROCLAIM (the company) and **Take Flight** (the VBS / missions-experience program).
 
-**Live preview:** https://iambarabbas.github.io/go-proclaim-site/
+- Palette: "Market day" — sea-glass #4F6F66, deep sea-glass #3E5A53, chambray #708A9C, straw #E4B15D, ochre #BC9051, cream #FAF6EE, ink #2F3D3A
+- Logo: dark blue #22304A circle with a gold #E8BC57 paper plane (gold circle on dark backgrounds)
+- Type: Inter Tight headings, Inter body
+- Shared styles and behaviour: `assets/brand.css`, `assets/brand.js`
 
-## Pages
-- `index.html`: Home
-- `curriculum.html`: Curriculum
-- `madagascar.html`: Madagascar (template for every destination)
-- `about.html`: About
-- `membership.html`: Membership
-- `login.html`, `member.html`, `community.html`: Members area preview (sample content)
+Pages: Home, Take Flight (curriculum), Madagascar (destination template), About, Subscription, Log in / Join, subscriber Dashboard and Community (sample content).
 
-## Notes
-- Plain HTML, CSS and JavaScript. No build step. Shared styles and motion live in `assets/site.css` and `assets/site.js`.
-- Fonts (Oswald, Montserrat, Caveat Brush) are self-hosted in `assets/`.
-- This is a preview. Every page is marked `noindex` and `robots.txt` blocks search engines. Remove both at launch.
-- Members pages use sample content. Login, payments and the community are not wired up yet.
+The original design is saved under the tag `v1-original` and is still on `main`.
+All pages are marked noindex and `robots.txt` blocks search engines until launch.

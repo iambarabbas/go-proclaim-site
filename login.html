@@ -1,105 +1,105 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Member Login | GO PROCLAIM</title>
-<!--seo-->
-<meta name="description" content="Log in or join GO PROCLAIM.">
-<meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#1E2D4F">
-<link rel="icon" type="image/png" href="assets/icon.png">
-<!--/seo-->
-<meta name="claude:search" content="The GO PROCLAIM member login and join screen: a painted check-in illustration beside a boarding-pass styled form with tabs to log in or create an account, plus an email login-link option.">
-<link rel="stylesheet" href="assets/site.css">
-<script>document.documentElement.classList.add('js')</script>
+<title>Log in | GO PROCLAIM</title>
+<meta name="claude:search" content="A log in and join page for a kids missions curriculum, styled as a boarding pass with tabs beside a photo of kids at check-in.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/icon-market.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/brand.css">
+<style>
+.gate{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100vh - 72px)}
+.gate .ph{position:relative;overflow:hidden;background:var(--navy)}
+.gate .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 40%}
+.gate .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(22,24,22,.75),rgba(22,24,22,0) 55%)}
+.gate .ph div{position:absolute;left:clamp(24px,5vw,72px);bottom:clamp(32px,5vw,72px);z-index:1;color:#fff}
+.gate .ph .eyebrow{color:var(--light)}
+.gate .ph h1{font-size:clamp(40px,4.6vw,68px);font-weight:600;letter-spacing:-.045em;line-height:1;margin:0;color:#fff}
+.gate .fm{display:grid;place-items:center;padding:clamp(32px,5vw,72px) max(5vw,20px);background:var(--sand)}
+.ticket{width:min(100%,460px);background:#fff;border-radius:24px;box-shadow:0 30px 80px rgba(30,40,38,.14);overflow:hidden}
+.ticket .tt{background:var(--indigo);color:#fff;padding:18px 26px;display:flex;justify-content:space-between;align-items:center;font:500 14px "Inter Tight",sans-serif}
+.ticket .tt img{height:24px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
+.tabs button{min-height:56px;border:0;background:none;font:500 16px "Inter Tight",sans-serif;color:var(--muted);cursor:pointer;position:relative}
+.tabs button[aria-selected=true]{color:var(--ink)}
+.tabs button[aria-selected=true]::after{content:"";position:absolute;left:24px;right:24px;bottom:-1px;height:2px;background:var(--acc)}
+.ticket form{padding:26px}
+.row2{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:2px 0 18px;font-size:14px}
+.row2 label{display:flex;gap:8px;align-items:center;color:var(--muted)}
+.row2 a{color:var(--ink)}
+.ticket .btn{width:100%}
+.or{display:flex;align-items:center;gap:12px;margin:16px 0;color:var(--muted);font-size:13px}
+.or::before,.or::after{content:"";flex:1;border-top:1px solid var(--line)}
+.btn.line{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn.line:hover{background:#fff;color:var(--ink);border-color:var(--ink);box-shadow:0 0 0 4px rgba(47,61,58,.06)}
+.fare2{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-radius:12px;background:var(--sage);margin:4px 0 18px;font-size:14px}
+.fare2 b{font:600 18px "Inter Tight",sans-serif;color:var(--ink)}
+@media(max-width:860px){.gate{grid-template-columns:1fr}.gate .ph{min-height:300px}}
+</style>
 </head>
 <body>
-<div class="page"><!-- NAV -->
-<div style="position:sticky;top:16px;z-index:10;padding:0 16px">
-<nav class="mainnav" aria-label="Main" style="max-width:1408px;box-sizing:border-box;margin:0 auto;background:#FFFFFF;border-radius:999px;box-shadow:0 8px 30px rgba(31,42,68,0.10);padding:8px 10px 8px 28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
-<a href="index.html" style="display:flex;align-items:center"><img src="assets/logo.png" alt="GO PROCLAIM home" style="height:52px;width:auto;display:block"></a>
-<div style="display:flex;flex-wrap:wrap;align-items:center;gap:26px;font-size:16px;font-weight:600">
-<a href="curriculum.html" class="navlink" style="text-decoration:none">Curriculum</a>
-<a href="madagascar.html" class="navlink" style="text-decoration:none">Destinations</a>
-<a href="about.html" class="navlink" style="text-decoration:none">About</a>
-<a href="membership.html" class="navlink" style="text-decoration:none">Membership</a>
-<a href="login.html" class="navlink on" style="text-decoration:none" aria-current="page">Member login</a>
-<a class="btn" href="index.html#sample" style="text-decoration:none;background:#C2551B;color:#FFFFFF;padding:13px 22px;border-radius:999px;font-size:14px;letter-spacing:1px;text-transform:uppercase">Free sample <span class="arr">→</span></a>
-<details class="mmenu"><summary aria-label="Menu">Menu</summary><div class="mmenu-list">
-<a href="index.html">Home</a><a href="curriculum.html">Curriculum</a><a href="madagascar.html">Destinations</a><a href="about.html">About</a><a href="membership.html">Membership</a><a href="login.html">Member login</a><a href="index.html#sample">Free sample</a>
-</div></details>
-</div>
-</nav>
-</div>
-<a class="mcta" href="index.html#sample">Get the free India sample <span class="arr">→</span></a>
-
-<section style="padding:24px 16px 96px">
-<div style="max-width:1408px;margin:0 auto;display:flex;flex-wrap:wrap;gap:24px;align-items:stretch">
-<div style="flex:1 1 480px;min-width:0;min-height:560px;border-radius:32px;overflow:hidden;position:relative;background:#1E2D4F">
-<img src="assets/checkin.webp" alt="A flight attendant stamps children's passports" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
-<div style="position:absolute;left:0;right:0;bottom:0;padding:40px;background:linear-gradient(transparent,rgba(20,30,55,.85));color:#FFFFFF">
-<div class="eyebrow" style="color:#F2A23D">Gate open</div>
-<div class="h2" style="font-size:clamp(32px,3.5vw,48px)">Welcome back, <span class="nw"><em style="color:#F2A23D">GOer</em>.</span></div>
-</div>
-</div>
-<div style="flex:1 1 440px;min-width:0;display:flex;align-items:center;justify-content:center;padding:24px 0">
-<div class="card pass" style="width:100%;max-width:520px;overflow:hidden;border-radius:28px">
-<div style="background:#C2551B;color:#FFFFFF;padding:16px 30px;display:flex;justify-content:space-between;align-items:center"><span class="eyebrow" style="color:#FFFFFF;font-size:17px">Boarding pass · Members</span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="#FFFFFF" style="transform:rotate(90deg)"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"></path></svg></div>
-<div role="tablist" aria-label="Log in or join" style="display:flex;gap:6px;padding:22px 30px 0">
-<button role="tab" id="t-login" aria-selected="true" aria-controls="p-login" class="tabbtn b" style="padding:12px 20px">Log in</button>
-<button role="tab" id="t-join" aria-selected="false" aria-controls="p-join" class="tabbtn b" style="padding:12px 20px">Join</button>
-</div>
-<form id="p-login" role="tabpanel" aria-labelledby="t-login" style="padding:24px 30px 32px;display:flex;flex-direction:column;gap:16px" onsubmit="event.preventDefault();location.href='member.html'">
-<div class="field"><label for="le">Email</label><input id="le" class="input" type="email" autocomplete="email" placeholder="you@church.org"></div>
-<div class="field"><label for="lp">Password</label><input id="lp" class="input" type="password" autocomplete="current-password"></div>
-<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:14px"><label style="display:flex;gap:8px;align-items:center"><input type="checkbox"> Keep me signed in</label><a href="#forgot" style="font-weight:600">Forgot password?</a></div>
-<button class="b b-n btn" type="submit" style="justify-content:center">Board now <span class="arr">→</span></button>
-<div style="display:flex;align-items:center;gap:12px;color:#5A6582;font-size:13px"><hr class="dash" style="flex:1">or<hr class="dash" style="flex:1"></div>
-<button class="b b-w" type="button" style="justify-content:center;border:1.5px solid #DDD5C6">Email me a login link</button>
-<p class="note" style="margin:0;text-align:center">Preview: "Board now" opens the sample dashboard.</p>
-</form>
-<form id="p-join" role="tabpanel" aria-labelledby="t-join" hidden style="padding:24px 30px 32px;display:flex;flex-direction:column;gap:16px" onsubmit="event.preventDefault();location.href='member.html'">
-<div class="field"><label for="jn">Full name</label><input id="jn" class="input" autocomplete="name"></div>
-<div class="field"><label for="je">Email</label><input id="je" class="input" type="email" autocomplete="email"></div>
-<div class="field"><label for="jo">Church, school or co-op</label><input id="jo" class="input" autocomplete="organization"></div>
-<div class="field"><label for="jp">Create a password</label><input id="jp" class="input" type="password" autocomplete="new-password"></div>
-<div style="background:#F7F1E5;border-radius:16px;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><div><div class="eyebrow" style="font-size:13px;color:#5A6582">Your fare</div><div class="h3" style="font-size:22px">[PRICE] / month</div></div><a href="membership.html" style="font-size:14px;font-weight:600">What's included</a></div>
-<button class="b b-o btn" type="submit" style="justify-content:center">Continue to payment <span class="arr">→</span></button>
-<p class="note" style="margin:0;text-align:center">Secure checkout by Stripe. You can cancel from your account.</p>
-</form>
-</div>
-</div>
-</div>
+<header class="top">
+  <div class="in">
+    <a class="logo" href="index.html" aria-label="GO PROCLAIM home"><img src="assets/logo-a-market.svg" alt="GO PROCLAIM" width="378" height="72"></a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav">
+      <a class="nl c1" href="curriculum.html">Take Flight</a>
+      <a class="nl c2" href="index.html#destinations">Destinations</a>
+      <a class="nl c3" href="about.html">About</a>
+      <a class="nl c4" href="membership.html">Subscription</a>
+      <a class="nl c5" href="login.html" aria-current="page">Log in</a>
+      <a class="btn" href="membership.html">Subscribe</a>
+    </nav>
+  </div>
+</header>
+<section class="gate">
+  <div class="ph"><img src="assets/checkin.webp" alt="A flight attendant stamps children's passports" fetchpriority="high"><div><p class="eyebrow">Gate open</p><h1>Welcome back, GOer.</h1></div></div>
+  <div class="fm">
+    <div class="ticket">
+      <div class="tt"><img src="assets/logo-a-market-white.svg" alt="GO PROCLAIM"><span>Boarding pass · Subscribers</span></div>
+      <div class="tabs" role="tablist"><button role="tab" data-tab="login" aria-selected="true">Log in</button><button role="tab" data-tab="join" aria-selected="false">Join</button></div>
+      <form data-panel="login" onsubmit="event.preventDefault();location.href='member.html'">
+        <label class="field">Email<input type="email" autocomplete="email" placeholder="you@church.org"></label>
+        <label class="field">Password<input type="password" autocomplete="current-password"></label>
+        <div class="row2"><label><input type="checkbox" checked> Keep me signed in</label><a href="#forgot">Forgot password?</a></div>
+        <button class="btn dark" type="submit">Board now</button>
+        <div class="or">or</div>
+        <button class="btn line" type="button" onclick="this.textContent='Preview only'">Email me a login link</button>
+        <p class="note" style="margin:14px 0 0;text-align:center">Preview: no account needed. <a href="member.html">Open the subscriber area →</a></p>
+      </form>
+      <form data-panel="join" hidden data-preview>
+        <label class="field">Full name<input autocomplete="name" required></label>
+        <label class="field">Email<input type="email" autocomplete="email" required></label>
+        <label class="field">Church, school or co-op<input autocomplete="organization"></label>
+        <label class="field">Create a password<input type="password" autocomplete="new-password" required></label>
+        <div class="fare2"><span>Your fare<br><b>Price to be confirmed</b></span><a href="membership.html">What's included</a></div>
+        <button class="btn dark" type="submit">Continue to payment</button>
+        <p class="note" style="margin:14px 0 0;text-align:center">Secure checkout by Stripe. You can cancel from your account.</p>
+        <p class="ok" role="status" style="text-align:center;margin-top:10px">This is a preview, so nothing was sent.</p>
+      </form>
+    </div>
+  </div>
 </section>
-<style>.tabbtn{background:transparent;color:#1E2D4F}.tabbtn[aria-selected=true]{background:#1E2D4F;color:#FFFFFF}</style>
-<script>{
-const tabs=[...document.querySelectorAll('.tabbtn')];
-function show(id){tabs.forEach(t=>{const on=t.id===id;t.setAttribute('aria-selected',on);document.getElementById(t.getAttribute('aria-controls')).hidden=!on;});}
-tabs.forEach(t=>t.addEventListener('click',()=>show(t.id)));
-if(location.hash==='#join')show('t-join');
-}</script>
-<!-- FOOTER -->
-<footer style="background:#FFFFFF;border-top:1px solid #E6E1D8;padding:72px 24px 48px">
-<div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:48px;justify-content:space-between">
-<div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:18px">
-<img loading="lazy" decoding="async" src="assets/logo.png" alt="GO PROCLAIM" style="height:72px;width:auto;align-self:flex-start">
-<p style="margin:0;font-family:'Caveat Brush',cursive;font-size:24px;line-height:1.3;color:#1E2D4F">Know Him. <span style="color:#C2551B">Love Him.</span> Proclaim Him.</p>
-<form style="display:flex;flex-direction:column;gap:10px;max-width:420px" onsubmit="event.preventDefault()">
-<label for="nl" style="font-size:15px;font-weight:700">Get a new destination in your inbox</label>
-<div style="display:flex;flex-wrap:wrap;gap:10px">
-<input id="nl" type="email" placeholder="you@church.org" style="flex:1 1 200px;height:50px;border-radius:999px;border:1px solid #D6D0C4;padding:0 20px;font-size:16px;font-family:inherit;background:#F7F1E5">
-<button class="btn" type="submit" style="height:50px;padding:0 22px;border:0;border-radius:999px;background:#C2551B;color:#FFFFFF;font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;font-family:inherit">Stamp me in</button>
-</div>
-</form>
-</div>
-<div style="display:flex;flex-wrap:wrap;gap:48px"><div style="display:flex;flex-direction:column;gap:10px;min-width:150px"><div class="eyebrow" style="font-size:14px">Experiences</div><a href="madagascar.html" style="text-decoration:none;font-size:15px">Madagascar</a><a href="index.html#destinations" style="text-decoration:none;font-size:15px">All destinations</a><a href="index.html#sample" style="text-decoration:none;font-size:15px">Free India sample</a></div><div style="display:flex;flex-direction:column;gap:10px;min-width:150px"><div class="eyebrow" style="font-size:14px">Curriculum</div><a href="curriculum.html#more" style="text-decoration:none;font-size:15px">VBS Week</a><a href="curriculum.html#more" style="text-decoration:none;font-size:15px">Teen Course</a><a href="curriculum.html#more" style="text-decoration:none;font-size:15px">Passport Guide</a><a href="curriculum.html#more" style="text-decoration:none;font-size:15px">Training & events</a></div><div style="display:flex;flex-direction:column;gap:10px;min-width:150px"><div class="eyebrow" style="font-size:14px">GO PROCLAIM</div><a href="about.html" style="text-decoration:none;font-size:15px">About</a><a href="membership.html" style="text-decoration:none;font-size:15px">Membership</a><a href="login.html" style="text-decoration:none;font-size:15px">Member login</a><a href="about.html#contact" style="text-decoration:none;font-size:15px">Contact</a></div></div>
-</div>
-<div style="max-width:1200px;margin:48px auto 0;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;font-size:14px;color:#5A6582">
-<div>© 2026 GO PROCLAIM · Seedfall Studios LLC · Statistic source: Joshua Project</div>
-<div style="display:flex;gap:24px"><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="about.html#contact">Contact</a></div>
-</div>
+<footer>
+  <div class="wrap">
+    <div class="fin">
+      <div>
+        <img class="lg" src="assets/logo-a-market-white.svg" alt="GO PROCLAIM" width="378" height="72" loading="lazy">
+        <p class="tag">Know Him. Love Him. Proclaim Him.</p>
+        <p style="margin:0 0 10px;font-size:14px">Get a new destination in your inbox</p>
+        <form class="mini" data-preview><input type="email" placeholder="Email" aria-label="Email" required><button class="btn" type="submit">Stamp me in</button></form>
+      </div>
+      <div><h4>Experiences</h4><ul><li><a href="madagascar.html">Madagascar</a></li><li><a href="index.html#destinations">All destinations</a></li><li><a href="membership.html">Subscribe</a></li></ul></div>
+      <div><h4>Take Flight</h4><ul><li><a href="curriculum.html">How it works</a></li><li><a href="curriculum.html#more">VBS Week</a></li><li><a href="curriculum.html#more">Teen Course</a></li><li><a href="curriculum.html#more">Passport Guide</a></li><li><a href="curriculum.html#more">Training &amp; events</a></li></ul></div>
+      <div><h4>GO PROCLAIM</h4><ul><li><a href="about.html">About</a></li><li><a href="membership.html">Subscription</a></li><li><a href="login.html">Log in</a></li><li><a href="member.html">Subscriber area (preview)</a></li><li><a href="about.html#contact">Contact</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© 2026 GO PROCLAIM · Seedfall Studios LLC · Statistic source: Joshua Project</span><span><a href="#privacy">Privacy</a><a href="#terms">Terms</a></span></div>
+  </div>
 </footer>
-</div><script src="assets/site.js"></script>
+<script src="assets/brand.js"></script>
+
 </body>
 </html>
