@@ -7,6 +7,12 @@
 <meta name="claude:search" content="The curriculum page of a kids missions curriculum: a photo hero, a five-stop route from check-in to proclaim, cards for VBS, teen, preschool and leader resources, and a look inside the printed guide.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="assets/icon-market.svg">
+<meta name="description" content="Take Flight by GO PROCLAIM: a hands-on kids missions curriculum for churches, VBS and homeschool groups. Kids board a plane, step into an unreached nation and learn to proclaim Jesus.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="GO PROCLAIM">
+<meta property="og:title" content="Take Flight: Missions Curriculum for Kids, VBS, Teens &amp; Preschool | GO PROCLAIM"><meta property="og:description" content="Take Flight by GO PROCLAIM: a hands-on kids missions curriculum for churches, VBS and homeschool groups. Kids board a plane, step into an unreached nation and learn to proclaim Jesus.">
+<meta property="og:image" content="https://iambarabbas.github.io/go-proclaim-site/new/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="assets/realstage.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/brand.css">
@@ -15,7 +21,7 @@
 .route::before{content:"";position:absolute;left:4%;right:4%;top:calc(clamp(150px,13vw,200px) + 22px);border-top:2px dashed color-mix(in srgb,var(--acc) 45%,transparent)}
 .stop img{width:100%;height:clamp(150px,13vw,200px);object-fit:cover;border-radius:18px}
 .stop .dot{position:relative;width:44px;height:44px;margin:0 0 18px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font:600 16px "Inter Tight",sans-serif;box-shadow:0 0 0 6px #fff;transform:translateY(-22px)}
-.stop:nth-child(2) .dot{background:#708A9C}.stop:nth-child(3) .dot{background:#BC9051}.stop:nth-child(4) .dot{background:#5E7A8E}.stop:nth-child(5) .dot{background:#22304A}
+.stop:nth-child(2) .dot{background:#5E7A8E}.stop:nth-child(3) .dot{background:#8E6A38}.stop:nth-child(4) .dot{background:#5E7A8E}.stop:nth-child(5) .dot{background:#22304A}
 .stop h3{font-size:22px;margin:-8px 0 8px}.stop p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.6}
 @media(max-width:980px){.route{grid-template-columns:repeat(2,minmax(0,1fr))}.route::before{display:none}}
 @media(max-width:560px){.route{grid-template-columns:1fr}}
@@ -32,11 +38,11 @@
 <body>
 <header class="top">
   <div class="in">
-    <a class="logo" href="index.html" aria-label="GO PROCLAIM home"><img src="assets/logo-a-market.svg" alt="GO PROCLAIM" width="378" height="72"></a>
+    <a class="logo" href="index.html" aria-label="GO PROCLAIM home"><img src="assets/logo-a-market.svg" alt="GO PROCLAIM" width="346" height="72"></a>
     <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav">
       <a class="nl c1" href="curriculum.html" aria-current="page">Take Flight</a>
-      <a class="nl c2" href="index.html#destinations">Destinations</a>
+      <a class="nl c2" href="destinations.html">Destinations</a>
       <a class="nl c3" href="about.html">About</a>
       <a class="nl c4" href="membership.html">Subscription</a>
       <a class="nl c5" href="login.html">Log in</a>
@@ -76,12 +82,13 @@
 
 <section class="band" id="inside">
   <div class="wrap inside">
-    <div class="shot"><img src="assets/postcard.webp" alt="The printable Madagascar postcard from a GO PROCLAIM guide" loading="lazy"></div>
+    <button class="shot" data-gallery aria-label="Look inside the guide" style="border:0;width:100%;text-align:left"><img src="assets/postcard.webp" alt="The printable Madagascar postcard from a GO PROCLAIM guide" loading="lazy"></button>
     <div>
       <p class="eyebrow">Designed like a travel guide</p>
       <h2>Take a look inside.</h2>
       <p class="lead" style="margin:0 0 28px">Written for leaders, built for kids to experience.</p>
       <ul class="pages"><li><b>Postcard</b><span>Every journey starts with an invitation.</span></li><li><b>Passport page</b><span>Country facts, key phrase and the Prayer Peg.</span></li><li><b>Story spread</b><span>A true-to-life story of Jesus at work, told through painted art.</span></li><li><b>Signature game</b><span>The game that turns kids from "unreached" into GOers.</span></li><li><b>Theological connection</b><span>Scripture tied to every cultural moment.</span></li><li><b>Leader quick reference</b><span>Roles, timing and supplies on one page.</span></li></ul>
+      <button class="linkbtn" data-gallery style="margin-top:22px">Look inside the guide →</button>
     </div>
   </div>
 </section>
@@ -101,12 +108,12 @@
   <div class="wrap">
     <div class="fin">
       <div>
-        <img class="lg" src="assets/logo-a-market-white.svg" alt="GO PROCLAIM" width="378" height="72" loading="lazy">
+        <img class="lg" src="assets/logo-a-market-white.svg" alt="GO PROCLAIM" width="346" height="72" loading="lazy">
         <p class="tag">Know Him. Love Him. Proclaim Him.</p>
         <p style="margin:0 0 10px;font-size:14px">Get a new destination in your inbox</p>
         <form class="mini" data-preview><input type="email" placeholder="Email" aria-label="Email" required><button class="btn" type="submit">Stamp me in</button></form>
       </div>
-      <div><h4>Experiences</h4><ul><li><a href="madagascar.html">Madagascar</a></li><li><a href="index.html#destinations">All destinations</a></li><li><a href="membership.html">Subscribe</a></li></ul></div>
+      <div><h4>Experiences</h4><ul><li><a href="madagascar.html">Madagascar</a></li><li><a href="destinations.html">All destinations</a></li><li><a href="membership.html">Subscribe</a></li></ul></div>
       <div><h4>Take Flight</h4><ul><li><a href="curriculum.html">How it works</a></li><li><a href="curriculum.html#more">VBS Week</a></li><li><a href="curriculum.html#more">Teen Course</a></li><li><a href="curriculum.html#more">Passport Guide</a></li><li><a href="curriculum.html#more">Training &amp; events</a></li></ul></div>
       <div><h4>GO PROCLAIM</h4><ul><li><a href="about.html">About</a></li><li><a href="membership.html">Subscription</a></li><li><a href="login.html">Log in</a></li><li><a href="member.html">Subscriber area (preview)</a></li><li><a href="about.html#contact">Contact</a></li></ul></div>
     </div>

@@ -7,7 +7,7 @@ New brand for GO PROCLAIM (the company) and **Take Flight** (the VBS / missions-
 - Type: Inter Tight headings, Inter body
 - Shared styles and behaviour: `assets/brand.css`, `assets/brand.js`
 
-Pages: Home, Take Flight (curriculum), Madagascar (destination template), About, Subscription, Log in / Join, subscriber Dashboard and Community (sample content).
+Pages: Home, Take Flight (curriculum), Destinations, Madagascar (destination template), About, Subscription, Log in / Join, subscriber Dashboard and Community (sample content).
 
 The original design is saved under the tag `v1-original` and is still on `main`.
 All pages are marked noindex and `robots.txt` blocks search engines until launch.
