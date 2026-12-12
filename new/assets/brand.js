@@ -100,6 +100,54 @@
     setTimeout(tick, tiles.length * 110 + 700);
   });
 
+
+  // ---------- look inside: guide gallery ----------
+  const slides = window.GP_GALLERY || [
+    { src: 'assets/postcard.webp', t: 'Postcard', d: 'Every journey starts with an invitation.' },
+    { t: 'Passport page', d: 'Country facts, key phrase and the Prayer Peg.' },
+    { t: 'Story spread', d: 'A true-to-life story of Jesus at work, told through painted art.' },
+    { t: 'Signature game', d: 'The game that turns kids from "unreached" into GOers.' },
+    { t: 'Theological connection', d: 'Scripture tied to every cultural moment.' },
+    { t: 'Leader quick reference', d: 'Roles, timing and supplies on one page.' }
+  ];
+  const triggers = $$('[data-gallery]');
+  if (triggers.length) {
+    const g = document.createElement('dialog'); g.className = 'gal'; g.setAttribute('aria-label', 'Look inside the guide');
+    g.innerHTML = '<button class="x" aria-label="Close">×</button><div class="stage"><div class="img"></div><div class="info"><small></small><h3></h3><p></p><div class="nav2"><div class="dots"></div><button class="rnd" data-d="-1" aria-label="Previous page"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button class="rnd" data-d="1" aria-label="Next page"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></div></div>';
+    document.body.appendChild(g);
+    let i = 0;
+    const show = n => {
+      i = (n + slides.length) % slides.length; const s = slides[i];
+      const box = $('.img', g); box.textContent = '';
+      if (s.src) { const im = new Image(); im.src = s.src; im.alt = s.t; box.appendChild(im); }
+      else { const ph = document.createElement('div'); ph.className = 'ph2'; ph.textContent = 'Photo of this page coming from Tony'; box.appendChild(ph); }
+      $('small', g).textContent = 'Inside the guide · ' + (i + 1) + ' of ' + slides.length;
+      $('h3', g).textContent = s.t; $('.info p', g).textContent = s.d;
+      $('.dots', g).innerHTML = slides.map((_, k) => `<i class="${k === i ? 'on' : ''}"></i>`).join('');
+    };
+    $$('[data-d]', g).forEach(b => b.addEventListener('click', () => show(i + +b.dataset.d)));
+    $('.x', g).addEventListener('click', () => g.close());
+    g.addEventListener('click', e => { if (e.target === g) g.close(); });
+    g.addEventListener('keydown', e => { if (e.key === 'ArrowRight') show(i + 1); if (e.key === 'ArrowLeft') show(i - 1); });
+    triggers.forEach(t => t.addEventListener('click', () => { show(0); g.showModal(); }));
+  }
+
+  // ---------- phones: sticky subscribe bar ----------
+  if ($('header.top') && !document.body.dataset.nobar) {
+    const bar = document.createElement('div'); bar.className = 'mbar';
+    bar.innerHTML = '<span>Take Flight<br>by GO PROCLAIM</span><a class="btn" href="membership.html">Subscribe</a>';
+    document.body.appendChild(bar);
+    const hero = $('.hero, .phero, .dhero'); const stops = $$('.cta, footer');
+    let pastHero = false, nearEnd = false;
+    const upd = () => bar.classList.toggle('show', pastHero && !nearEnd);
+    if ('IntersectionObserver' in window) {
+      if (hero) new IntersectionObserver(e => { pastHero = !e[0].isIntersecting; upd(); }).observe(hero); else { pastHero = true; }
+      const vis = new Set();
+      const ob2 = new IntersectionObserver(en => { en.forEach(x => x.isIntersecting ? vis.add(x.target) : vis.delete(x.target)); nearEnd = vis.size > 0; upd(); });
+      stops.forEach(s => ob2.observe(s));
+    }
+  }
+
   // simple reactions in the community preview
   $$('[data-react]').forEach(b => b.addEventListener('click', () => {
     const on = b.classList.toggle('on'); const n = $('b', b); if (n) n.textContent = +n.textContent + (on ? 1 : -1);
