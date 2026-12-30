@@ -7,7 +7,6 @@ Clickable preview of the new GO PROCLAIM website and members area.
 ## Pages
 - `index.html`: Home
 - `curriculum.html`: Curriculum
-- `madagascar.html`: Madagascar (template for every destination)
 - `about.html`: About
 - `membership.html`: Membership
 - `login.html`, `member.html`, `community.html`: Members area preview (sample content)
