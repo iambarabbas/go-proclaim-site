@@ -7,7 +7,7 @@ New brand for GO PROCLAIM. "Take Flight" is a button and travel phrase, not a pr
 - Type: Inter Tight headings, Inter body
 - Shared styles and behaviour: `assets/brand.css`, `assets/brand.js`
 
-Pages: Home, Curriculum, Destinations, About, Subscription, Log in / Join, subscriber Dashboard and Community (sample content).
+Pages: Home, Destinations, Curriculum, VBS & Teens, Look Inside, About, Subscription, Log in / Join, subscriber Dashboard and Community (sample content).
 
 The original design is saved under the tag `v1-original` and is still on `main`.
 All pages are marked noindex and `robots.txt` blocks search engines until launch.
